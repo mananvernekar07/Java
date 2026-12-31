@@ -38,7 +38,7 @@ These notes are useful for beginners who want to learn Java step by step and ref
 
 **Notes available:**
 - 📄 [Java Notes](./Java%20Notes.pdf)
-- 📄 [Object-Oriented Programming (OOP) Notes](./OOP-Notes)
+- 📄 [Object-Oriented Programming (OOP) Notes](./OOP%20Notes)
 
 ## 🚀 Projects
 
