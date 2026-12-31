@@ -12,15 +12,17 @@ I'll continue updating this repository with new notes, code examples, and projec
 Java/
 │
 ├── 📁 NumberGuessingGame/
-│   ├── Java source files
+│   ├── Main.java
 │   └── README.md
 │
-├── 📄 Java Notes
+├── 📁 OOP-Notes/
+│   ├── OOP_Notes.pdf
+│   └── README.md
+│
+├── 📄 Java Notes.pdf
 │
 └── README.md
 ```
-
-*The structure above is illustrative. File names and extensions may vary.*
 
 ## 📚 Java Notes
 
@@ -33,6 +35,10 @@ The notes section contains learning material to help me understand and revise Ja
 - 💻 Programming fundamentals
 
 These notes are useful for beginners who want to learn Java step by step and refer back to important concepts while practicing.
+
+**Notes available:**
+- 📄 [Java Notes](./Java%20Notes.pdf)
+- 📄 [Object-Oriented Programming (OOP) Notes](./OOP-Notes)
 
 ## 🚀 Projects
 
@@ -110,7 +116,7 @@ This repository will grow as I continue learning and practicing Java.
 
 ## 👨‍💻 Author
 
-**Manan Vernekar**
+**Manan**
 
 GitHub: [@mananvernekar07](https://github.com/mananvernekar07)
 
