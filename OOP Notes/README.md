@@ -4,7 +4,7 @@
 
 My handwritten OOP notes, with a typed summary for quick revision.
 
-📄 **[Read the handwritten notes (PDF)](OOP_Notes.pdf)**
+📄 **[Read the handwritten notes (PDF)](OOP%20Notes.pdf)**
 
 ## Topics
 - Classes and objects
