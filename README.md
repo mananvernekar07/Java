@@ -15,8 +15,8 @@ Java/
 │   ├── Main.java
 │   └── README.md
 │
-├── 📁 OOP-Notes/
-│   ├── OOP_Notes.pdf
+├── 📁 OOP Notes/
+│   ├── OOP Notes.pdf
 │   └── README.md
 │
 ├── 📄 Java Notes.pdf
