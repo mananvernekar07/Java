@@ -123,4 +123,4 @@ Showing only the essential details and hiding the implementation.
 - It saves memory, since only one copy of a static variable exists per class.
 
 ---
-✍️ Notes by [Manan Vernekar](https://github.com/mananvernekar07)
+✍️ Notes by [Manan](https://github.com/mananvernekar07)
